@@ -1,0 +1,4 @@
+.wewe-rss/
+*.db
+*.env
+.env.local

@@ -1,0 +1,12 @@
+services:
+  wewe-rss:
+    image: cooderl/wewe-rss-sqlite
+    container_name: wewe-rss
+    restart: always
+    ports:
+      - "4000:4000"
+    volumes:
+      - ~/.wewe-rss:/app/data
+    environment:
+      - DATABASE_URL=file:///app/data/wewe-rss.db
+      - AUTH_CODE=${AUTH_CODE:-123456}
